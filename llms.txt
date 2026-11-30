@@ -1,0 +1,20 @@
+# Keith Stern Roofing
+> Residential roofing contractor in Orange Park, Florida (Clay County). Roof repairs, re-roof installation, gutters and downspouts, flashing and waterproofing, roof ventilation, skylights, shingle and flat (modified bitumen) roofs. Licensed, bonded and insured, Florida license CCC1325623. Free estimates.
+
+- Phone: (904) 272-0244 · Fax: (904) 272-4093 · Email: keithsternroofing@yahoo.com
+- Address: 656 Blanding Blvd, Orange Park, FL 32073
+- Hours: Monday–Friday 8 AM–5 PM; closed Saturday and Sunday
+- Areas served: Orange Park, Fleming Island, Lake Asbury, Green Cove Springs, Middleburg, Argyle (Jacksonville)
+- Google rating: 4.7/5 from 44 reviews. BBB rating A+ (not accredited).
+- Owner: Keith Stern (per their website and BBB). Founded 1984 per their website; BBB lists the business as incorporated 1989.
+- Crew of employees (not subcontractors), own trucks and dump trucks, office and warehouse in Orange Park. Spanish-speaking team members.
+- Brands: Owens Corning, Atlas, CertainTeed, GAF, IKO.
+- Original website: https://www.keithsternroofing.com/
+
+## Pages
+- [Home](https://rgwebd.github.io/keithsternroofing-demo/)
+- [Roofing services](https://rgwebd.github.io/keithsternroofing-demo/roofing.html)
+- [About and process](https://rgwebd.github.io/keithsternroofing-demo/about.html)
+- [Reviews](https://rgwebd.github.io/keithsternroofing-demo/reviews.html)
+- [Gallery](https://rgwebd.github.io/keithsternroofing-demo/gallery.html)
+- [Contact, hours and FAQ](https://rgwebd.github.io/keithsternroofing-demo/contact.html)
