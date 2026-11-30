@@ -45,7 +45,7 @@ $$('.odo').forEach(o=>{const v=o.dataset.v;o.innerHTML='';[...v].forEach((ch,k)=
 // review clamp toggles
 $$('.rq.clamp').forEach(r=>{const b=$('.more',r);if(!b)return;const q=$('blockquote',r);requestAnimationFrame(()=>{if(q.scrollHeight<=q.clientHeight+4){b.remove();r.classList.remove('clamp')}});b.addEventListener('click',()=>{const o=r.classList.toggle('clamp');b.textContent=o?'Read more':'Show less';b.setAttribute('aria-expanded',!o)})});
 // rider builder
-const rbF=$('#rider-form');if(rbF){const out=$('#yb2'),town=$('#yb3');const upd=()=>{const s=$$('input[name=need]:checked',rbF).map(x=>x.value);const t=$('#town',rbF).value;out.textContent=s.length?s.join(' · ').toUpperCase():'FREE ESTIMATE';town.textContent=t?t:'Clay County, FL';
+const rbF=$('#rider-form');if(rbF){const out=$('#yb2'),town=$('#yb3');const upd=()=>{const s=$$('input[name=need]:checked',rbF).map(x=>x.value);const t=$('#town',rbF).value;if(out)out.textContent=s.length?s.join(' · ').toUpperCase():'FREE ESTIMATE';if(town)town.textContent=t?t:'Clay County, FL';
   const nm=$('#nm',rbF).value.trim(),ph=$('#ph',rbF).value.trim(),ad=$('#ad',rbF).value.trim();
   const body=`Hi Keith Stern Roofing,\n\nI'd like a free estimate.\nWhat I need: ${s.length?s.join(', '):'Not sure yet'}\nTown: ${t||'—'}\nAddress: ${ad||'—'}\nName: ${nm||'—'}\nPhone: ${ph||'—'}\n\nThanks!`;
   $('#mail').href='mailto:keithsternroofing@yahoo.com?subject='+encodeURIComponent('Free estimate request'+(t?' – '+t:''))+'&body='+encodeURIComponent(body)};
